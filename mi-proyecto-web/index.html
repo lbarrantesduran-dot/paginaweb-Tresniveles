@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tres Niveles - Desarrollo Web y IA</title>
+    <meta name="description" content="Transformamos tus ideas en realidad con desarrollo de software a medida, diseño web y soluciones de inteligencia artificial. ¡Impulsa tu negocio con Tres Niveles!">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Tres Niveles",
+      "url": "https://www.tresniveles.com",
+      "logo": "https://www.tresniveles.com/images/Logo3N.png",
+      "description": "Transformamos tus ideas en realidad con desarrollo de software a medida, diseño web y soluciones de inteligencia artificial. ¡Impulsa tu negocio con Tres Niveles!",
+      "telephone": "+51907948972",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+51907948972",
+        "contactType": "customer service"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Tu Dirección",
+        "addressLocality": "Tu Ciudad",
+        "postalCode": "00000",
+        "addressCountry": "Tu País"
+      },
+      "sameAs": [
+        "https://www.facebook.com/3niveles/",
+        "https://www.instagram.com/tres_niveles?igsh=d3ZxMmN6N3I4NDhl&utm_source=qr",
+        "https://www.linkedin.com/company/tres-niveles/"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Nuestros Servicios",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Desarrollo de Software",
+              "description": "Creación de soluciones de software a medida para optimizar procesos y potenciar negocios."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Desarrollo Web",
+              "description": "Diseño y desarrollo de sitios web modernos, funcionales y adaptados a las necesidades del cliente."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automatización de Procesos",
+              "description": "Implementación de sistemas para automatizar tareas repetitivas y aumentar la eficiencia operativa."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Agentes IA",
+              "description": "Desarrollo e integración de soluciones de inteligencia artificial para mejorar la toma de decisiones y la interacción."
+            }
+          }
+        ]
+      }
+    }
+    </script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">
+                <img src="images/Logo3N.png" alt="Logo de Tres Niveles">
+            </a>
+    
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <div class="hamburger-menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+
+        <div class="mobile-nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#portafolio">Portafolio</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero" id="inicio">
+            <div class="hero-text">
+                <p class="hero-pretitle">Tecnología que</p>
+                <h1 class="hero-title">Impulsa tu Negocio</h1>
+                <p class="hero-subtitle">Creamos soluciones de software y automatización a la medida para que tu empresa crezca.</p>
+            </div>
+            
+            <div class="hero-animation-container">
+                <div class="floating-elements">
+                    <div class="floating-element shape-1"></div>
+                    <div class="floating-element shape-2"></div>
+                    <div class="floating-element shape-3"></div>
+                    <div class="floating-element shape-4"></div>
+                </div>
+                <div class="floating-icons" aria-hidden="true">
+                    <img src="images/icon_software.svg" class="floating-icon" data-phrase="Desarrollo de Software" alt="Icono de Desarrollo de Software">
+                    <img src="images/icon_automatiza.svg" class="floating-icon" data-phrase="Automatización de Procesos" alt="Icono de Automatización de Procesos">
+                    <img src="images/icon_paginas_web.svg" class="floating-icon" data-phrase="Desarrollo Web" alt="Icono de Desarrollo Web">
+                    <img src="images/icon_desarrollo_app.svg" class="floating-icon" data-phrase="Desarrollo de Apps" alt="Icono de Desarrollo de Apps">
+                    <img src="images/icon_agentes_ia.svg" class="floating-icon" data-phrase="Agentes de Inteligencia Artificial" alt="Icono de Agentes de IA">
+                </div>
+                <div class="animated-text-wrapper">
+                    <div class="animated-text-phrase" data-phrase="Desarrollo de Software">Desarrollo de Software</div>
+                    <div class="animated-text-phrase" data-phrase="Automatización de Procesos">Automatización de Procesos</div>
+                    <div class="animated-text-phrase" data-phrase="Desarrollo Web">Desarrollo Web</div>
+                    <div class="animated-text-phrase" data-phrase="Desarrollo de Apps">Desarrollo de Apps</div>
+                    <div class="animated-text-phrase" data-phrase="Agentes de Inteligencia Artificial">Agentes de Inteligencia<br>Artificial</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="page-section about-section">
+            <div class="about-text-content">
+                <h2 class="section-title left-align">Conozca a Tres<br>Niveles</h2>
+                <p class="section-text left-align">Somos un equipo que impulsa a empresas y personas a transformar sus ideas en soluciones reales, aprovechando el poder de la inteligencia artificial y las últimas tecnologías. Creamos, potenciamos y adaptamos herramientas digitales para que trabajen a tu favor, de forma más inteligente, ágil y efectiva, impulsando así tu crecimiento y éxito.</p>
+                <a href="#contacto" class="cta-button">Contáctanos</a>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <p class="stat-label">Clientes satisfechos</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+50</span>
+                    <p class="stat-label">Proyectos completados</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+5</span>
+                    <p class="stat-label">Más de 5 años de experiencia</p>
+                </div>
+            </div>
+
+            <div id="servicios" class="services-new">
+                <div class="services-grid">
+                    <div class="service-card-new">
+                        <img src="images/imagen_desarrollosoft.svg" alt="Icono Desarrollo de Software" class="service-icon">
+                        <h3>Desarrollo de Software</h3>
+                        <p>Creamos soluciones personalizadas para potenciar tu negocio, desde sistemas internos hasta plataformas escalables.</p>
+                    </div>
+                    <div class="service-card-new">
+                        <img src="images/imagen_desarrolloweb.svg" alt="Icono Desarrollo Web" class="service-icon">
+                        <h3>Desarrollo Web</h3>
+                        <p>Diseñamos y desarrollamos sitios web modernos, funcionales y adaptados a tus objetivos.</p>
+                    </div>
+                    <div class="service-card-new">
+                        <img src="images/imagen_automatiza.svg" alt="Icono Automatización de Procesos" class="service-icon">
+                        <h3>Automatización de Procesos</h3>
+                        <p>Optimizamos y reducimos tareas repetitivas para aumentar la eficiencia de tu empresa.</p>
+                    </div>
+                    <div class="service-card-new">
+                        <img src="images/imagen_agente.svg" alt="Icono Agentes IA" class="service-icon">
+                        <h3>Agentes IA</h3>
+                        <p>Implementamos soluciones basadas en IA para potenciar la toma de decisiones y la interacción con clientes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-carousel-container">
+                <div class="tech-logos">
+                    <div class="logo-set">
+                        <img src="images/javascript.svg" alt="JavaScript">
+                        <img src="images/python.svg" alt="Python">
+                        <img src="images/postgresql.svg" alt="PostgreSQL">
+                        <img src="images/wordpress.svg" alt="WordPress">
+                        <img src="images/supabase_wordmark_light.svg" alt="Supabase">
+                        <img src="images/react_wordmark_light.svg" alt="React">
+                        <img src="images/pandacss.svg" alt="Pandacss">
+                        <img src="images/nodejs.svg" alt="Node.js">
+                        <img src="images/json.svg" alt="JSON">
+                        <img src="images/gemini_wordmark.svg" alt="Gemini">
+                        <img src="images/flutter.svg" alt="Flutter">
+                        <img src="images/figma.svg" alt="Figma">
+                        <img src="images/github_light.svg" alt="GitHub">
+                        <img src="images/html5.svg" alt="HTML5">
+                    </div>
+                    <div class="logo-set" aria-hidden="true">
+                        <img src="images/javascript.svg" alt="JavaScript">
+                        <img src="images/python.svg" alt="Python">
+                        <img src="images/postgresql.svg" alt="PostgreSQL">
+                        <img src="images/wordpress.svg" alt="WordPress">
+                        <img src="images/supabase_wordmark_light.svg" alt="Supabase">
+                        <img src="images/react_wordmark_light.svg" alt="React">
+                        <img src="images/pandacss.svg" alt="Pandacss">
+                        <img src="images/nodejs.svg" alt="Node.js">
+                        <img src="images/json.svg" alt="JSON">
+                        <img src="images/gemini_wordmark.svg" alt="Gemini">
+                        <img src="images/flutter.svg" alt="Flutter">
+                        <img src="images/figma.svg" alt="Figma">
+                        <img src="images/github_light.svg" alt="GitHub">
+                        <img src="images/html5.svg" alt="HTML5">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="page-section">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="swiper-container portfolio-carousel">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="images/projects/1.png" alt="Diseño de sitio web para Interamericana Norte">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/2.png" alt="Diseño de app para pedidos en comida rápida">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/3.png" alt="Diseño de ERP para empresa logística">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/4.png" alt="Diseño de app de venta de zapatillas para nuestro cliente">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/5.png" alt="Diseño de Agente IA para citas médicas">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/6.png" alt="Diseño de check list virtual para verificación de montacarga">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/7.png" alt="Diseño de app para pedidos de fast food">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/projects/8.png" alt="Diseño de app para finanzas personales">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clientes" class="page-section">
+            <h2 class="section-title">Nuestros Clientes</h2>
+            <div class="clients-carousel">
+                <img src="images/interamericana.png" alt="Logo de Interamericana">
+                <img src="images/logo_AGP.svg" alt="Logo de AGP">
+                <img src="images/Logo_American.png" alt="Logo de American">
+                <img src="images/logo_Miguelito.png" alt="Logo de Miguelito">
+                <img src="images/Logo_Tradesur.png" alt="Logo de Tradesur">
+            </div>
+        </section>
+
+        <section id="contacto" class="page-section">
+            <h2 class="section-title">Envíanos tu consulta</h2>
+             <p class="section-text">Y comencemos a trabajar juntos.</p>
+            <form class="contact-form" action="#" method="POST">
+                <input type="text" name="nombre" placeholder="Nombre" required>
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+                <input type="tel" name="telefono" placeholder="Teléfono">
+                <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Enlaces rápidos</h4>
+                <a href="#servicios">Servicios</a>
+                <a href="#portafolio">Portafolio</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-column">
+                <h4>Redes Sociales</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/3niveles/" aria-label="Facebook de la empresa" target="_blank" rel="noopener noreferrer">
+                        <img src="images/Facebook.svg" alt="Facebook">
+                    </a>
+                    <a href="https://www.instagram.com/tres_niveles?igsh=d3ZxMmN6N3I4NDhl&utm_source=qr" aria-label="Instagram de la empresa" target="_blank" rel="noopener noreferrer">
+                        <img src="images/Instagram.svg" alt="Instagram">
+                    </a>
+                    <a href="https://www.linkedin.com/company/tres-niveles/" aria-label="LinkedIn de la empresa" target="_blank" rel="noopener noreferrer">
+                        <img src="images/LinkedIn.svg" alt="LinkedIn">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-column">
+                 <p>&copy; 2025 Tres Niveles. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Botón de WhatsApp -->
+    <a href="https://wa.me/51907948972" class="whatsapp-fab" target="_blank" rel="noopener noreferrer">
+        <img src="images/botonWhats.svg" alt="WhatsApp" class="whatsapp-icon">
+        <span>Hablemos por WhatsApp</span>
+    </a>
+</body>
+</html>
